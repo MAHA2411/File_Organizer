@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Usage Analysis</title>
+</head>
+<body>
+    <h1>Word Usage Analysis Result</h1>
+
+    <!-- Place the graph here -->
+    <div>
+        <h2>Word Usage Graph</h2>
+        <img src="{{ url_for('static', filename='word_usage.png') }}" alt="Word Usage Graph">
+    </div>
+
+    <!-- Option to go back -->
+    <div>
+        <a href="{{ url_for('index') }}">Go Back</a>
+    </div>
+</body>
+</html>
